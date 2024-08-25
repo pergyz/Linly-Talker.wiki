@@ -96,47 +96,42 @@ Install the latest CUDA Toolkit which is compatible with PyTorch.
 ```bash
 wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
 sudo dpkg -i cuda-keyring_1.1-1_all.deb
-rm cuda-keyring_1.1-1_all.deb
 sudo apt-get update
-sudo apt-get install cuda-toolkit-12-4
+sudo apt-get install cuda-toolkit-12-4 ffmpeg libffi-dev libssl-dev
 ```
 
 [https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network)
+
+Build the latest Python.
+
+```bash
+wget https://www.python.org/ftp/python/3.12.5/Python-3.12.5.tgz
+tar -xvzf Python-3.12.5.tgz
+cd Python-3.12.5/
+./configure
+make
+sudo make altinstall
+```
+
+[https://docs.python.org/3/using/unix.html#building-python](https://docs.python.org/3/using/unix.html#building-python)
+
+Clone the GitHub repository and activate a virtual environment.
+
+```bash
+git clone https://github.com/pergyz/Linly-Talker.git
+cd Linly-Talker/
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+```
+
+Install the PyTorch.
+
+```bash
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+```
+
 [https://pytorch.org/](https://pytorch.org/)
-
-Download the public GPG key and add the conda repository to the sources list.
-
-```bash
-curl https://repo.anaconda.com/pkgs/misc/gpgkeys/anaconda.asc | gpg --dearmor > conda.gpg
-sudo install -o root -g root -m 644 conda.gpg /usr/share/keyrings/conda-archive-keyring.gpg
-gpg --keyring /usr/share/keyrings/conda-archive-keyring.gpg --no-default-keyring --fingerprint 34161F5BF5EB1D4BFBBB8F0A8AEB4F8B29D82806
-echo 'deb [arch=amd64 signed-by=/usr/share/keyrings/conda-archive-keyring.gpg] https://repo.anaconda.com/pkgs/misc/debrepo/conda stable main' | sudo tee -a /etc/apt/sources.list.d/conda.list
-```
-
-Install the Conda on your Debian-based distribution.
-
-```bash
-sudo apt update
-sudo apt install conda
-```
-
-Verify the installation.
-
-```bash
-source /opt/conda/etc/profile.d/conda.sh
-conda -V
-```
-
-[https://docs.conda.io/projects/conda/en/stable/user-guide/install/rpm-debian.html](https://docs.conda.io/projects/conda/en/stable/user-guide/install/rpm-debian.html)
-
-Create a new conda environment and activate it.
-
-```bash
-sudo bash -c 'source /opt/conda/etc/profile.d/conda.sh; conda update conda'
-conda create -n linly python=3.12
-conda activate linly
-```
-
 
 
 
