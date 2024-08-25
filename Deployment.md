@@ -116,6 +116,9 @@ cd ..
 
 [https://docs.python.org/3/using/unix.html#building-python](https://docs.python.org/3/using/unix.html#building-python)
 
+
+### 3.2 下载代码文件
+
 Clone the GitHub repository and activate a virtual environment.
 
 ```bash
@@ -130,28 +133,10 @@ Install the PyTorch.
 
 ```bash
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+pip install curl_cffi edge_tts gradio g4f openai transformers zhconv
 ```
 
 [https://pytorch.org/](https://pytorch.org/)
-
-
-
-### 3.2 下载代码文件
-
-根据Github上的说明，使用命令行下载模型文件和代码文件，利用学术加速会快一点
-
-```bash
-# 开启学术镜像，更快的clone代码 参考 https://www.autodl.com/docs/network_turbo/
-source /etc/network_turbo
-
-cd /root/autodl-tmp/
-# 下载代码
-git clone https://github.com/Kedreamix/Linly-Talker.git --depth 1
-
-# 取消学术加速
-unset http_proxy && unset https_proxy
-```
-
 
 
 ### 3.3 下载模型文件
