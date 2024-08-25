@@ -111,6 +111,7 @@ cd Python-3.12.5/
 ./configure
 make
 sudo make altinstall
+cd ..
 ```
 
 [https://docs.python.org/3/using/unix.html#building-python](https://docs.python.org/3/using/unix.html#building-python)
