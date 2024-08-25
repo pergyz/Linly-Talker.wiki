@@ -80,6 +80,16 @@ python app_talk.py
 ![进入终端](https://pic1.zhimg.com/v2-ab0bb3d4c1dcada54a3cae20860a981b.png)
 
 
+Fully update the system.
+
+```bash
+sudo apt update
+sudo apt upgrade
+```
+
+https://ubuntu.com/server/docs/how-to-upgrade-your-release#pre-upgrade-checklist
+
+
 
 ### 3.2 下载代码文件
 
