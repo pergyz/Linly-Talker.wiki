@@ -97,7 +97,7 @@ Install the latest CUDA Toolkit which is compatible with PyTorch.
 wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
 sudo dpkg -i cuda-keyring_1.1-1_all.deb
 sudo apt-get update
-sudo apt-get install cuda-toolkit-12-4 ffmpeg libffi-dev libssl-dev
+sudo apt-get install cuda-toolkit-12-4 ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaudio19-dev
 ```
 
 [https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network)
@@ -123,7 +123,7 @@ Clone the GitHub repository and activate a virtual environment.
 
 ```bash
 git clone https://github.com/pergyz/Linly-Talker.git
-cd Linly-Talker/
+cd ~/Linly-Talker/
 python3.12 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
@@ -133,7 +133,7 @@ Install the PyTorch.
 
 ```bash
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
-pip install curl_cffi edge_tts gradio g4f openai transformers zhconv
+pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
 ```
 
 [https://pytorch.org/](https://pytorch.org/)
@@ -150,11 +150,11 @@ pip install curl_cffi edge_tts gradio g4f openai transformers zhconv
 
 选择使用`modelscope`来下载会快一点，不需要开学术加速，记得首先需要先安装modelscope库
 
-```sh
-# 下载modelscope
-pip install modelscope -i https://pypi.tuna.tsinghua.edu.cn/simple
-cd /root/autodl-tmp/Linly-Talker
+```bash
+cd ~/Linly-Talker/
 sh scripts/download_models.sh
+wget https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc/mapping_00229-model.pth.tar -O ~/Linly-Talker/checkpoints/mapping_00229-model.pth.tar
+wget https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc/SadTalker_V0.0.2_256.safetensors -O ~/Linly-Talker/checkpoints/SadTalker_V0.0.2_256.safetensors
 ```
 
 ![下载文件](https://pic1.zhimg.com/v2-5f1edcc7f135797f130dbe1565e4e889.png)
