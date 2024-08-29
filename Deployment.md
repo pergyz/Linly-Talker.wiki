@@ -94,10 +94,13 @@ sudo apt upgrade
 Install the latest CUDA Toolkit which is compatible with PyTorch.
 
 ```bash
+nvidia-smi
+cd ~
 wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
 sudo dpkg -i cuda-keyring_1.1-1_all.deb
 sudo apt-get update
-sudo apt-get install cuda-toolkit-12-4 ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaudio19-dev
+sudo apt-get install cuda-toolkit-12-2
+sudo apt-get install ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaudio19-dev
 ```
 
 [https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network)
@@ -107,11 +110,10 @@ Build the latest Python.
 ```bash
 wget https://www.python.org/ftp/python/3.12.5/Python-3.12.5.tgz
 tar -xvzf Python-3.12.5.tgz
-cd Python-3.12.5/
-./configure
+cd ~/Python-3.12.5/
+~/Python-3.12.5/configure
 make
 sudo make altinstall
-cd ..
 ```
 
 [https://docs.python.org/3/using/unix.html#building-python](https://docs.python.org/3/using/unix.html#building-python)
@@ -122,6 +124,7 @@ cd ..
 Clone the GitHub repository and activate a virtual environment.
 
 ```bash
+cd ~
 git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/
 python3.12 -m venv .venv
@@ -133,6 +136,7 @@ Install the PyTorch.
 
 ```bash
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+pip install torch torchvision torchaudio
 pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
 ```
 
