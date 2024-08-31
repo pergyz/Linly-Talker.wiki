@@ -119,8 +119,7 @@ Clone the GitHub repository and activate a virtual environment.
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
-cd ~/Linly-Talker/
-python3.12 -m venv .venv
+cd ~/Linly-Talker/ && python3.12 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 ```
@@ -130,7 +129,8 @@ Install the PyTorch.
 ```bash
 pip install torch torchvision torchaudio
 pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
-pip install "git+https://github.com/facebookresearch/pytorch3d.git@stable"
+git clone https://github.com/facebookresearch/pytorch3d.git
+cd ~/pytorch3d/ && python setup.py install
 ```
 
 [https://pytorch.org/](https://pytorch.org/)  
