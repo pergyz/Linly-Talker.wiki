@@ -96,7 +96,7 @@ sudo apt install ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaudio19
 sudo reboot
 ```
 
-[https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network)
+[https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network)  
 [https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#environment-setup](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#environment-setup)
 
 Build the latest Python.
@@ -130,9 +130,11 @@ Install the PyTorch.
 ```bash
 pip install torch torchvision torchaudio
 pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
+pip install "git+https://github.com/facebookresearch/pytorch3d.git@stable"
 ```
 
-[https://pytorch.org/](https://pytorch.org/)
+[https://pytorch.org/](https://pytorch.org/)  
+[https://github.com/facebookresearch/pytorch3d/blob/main/INSTALL.md#building--installing-from-source](https://github.com/facebookresearch/pytorch3d/blob/main/INSTALL.md#building--installing-from-source)
 
 
 ### 3.3 下载模型文件
