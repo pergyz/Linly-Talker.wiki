@@ -82,25 +82,18 @@ python app_talk.py
 
 
 
-Fully update the system.
-
-```bash
-sudo apt update
-sudo apt upgrade
-```
-
-[https://ubuntu.com/server/docs/how-to-upgrade-your-release#pre-upgrade-checklist](https://ubuntu.com/server/docs/how-to-upgrade-your-release#pre-upgrade-checklist)
-
 Install the latest CUDA Toolkit which is compatible with PyTorch.
 
 ```bash
 nvidia-smi
-cd ~
-wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
-sudo dpkg -i cuda-keyring_1.1-1_all.deb
-sudo apt-get update
-sudo apt-get install cuda-toolkit-12-2
-sudo apt-get install ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaudio19-dev
+wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb -O ~/cuda-keyring_1.1-1_all.deb
+sudo dpkg -i ~/cuda-keyring_1.1-1_all.deb
+sudo apt update
+sudo apt install cuda-toolkit-12-2
+sudo apt update
+sudo apt upgrade
+sudo reboot
+sudo apt install ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaudio19-dev
 ```
 
 [https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network)
@@ -108,10 +101,10 @@ sudo apt-get install ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaud
 Build the latest Python.
 
 ```bash
-wget https://www.python.org/ftp/python/3.12.5/Python-3.12.5.tgz
-tar -xvzf Python-3.12.5.tgz
+wget https://www.python.org/ftp/python/3.12.5/Python-3.12.5.tgz -O ~/Python-3.12.5.tgz
+tar -xvzf ~/Python-3.12.5.tgz
 cd ~/Python-3.12.5/
-~/Python-3.12.5/configure
+./configure
 make
 sudo make altinstall
 ```
@@ -124,8 +117,7 @@ sudo make altinstall
 Clone the GitHub repository and activate a virtual environment.
 
 ```bash
-cd ~
-git clone https://github.com/pergyz/Linly-Talker.git
+cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -135,7 +127,6 @@ pip install --upgrade pip
 Install the PyTorch.
 
 ```bash
-pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
 pip install torch torchvision torchaudio
 pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
 ```
