@@ -141,21 +141,21 @@ Clone the GitHub repository and activate a virtual environment.
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && python3.12 -m venv .venv312
-source .venv/bin/activate
+source .venv312/bin/activate
 pip install --upgrade pip
 ```
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && python3.11 -m venv .venv311
-source .venv/bin/activate
+source .venv311/bin/activate
 pip install --upgrade pip
 ```
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && python3.10 -m venv .venv310
-source .venv/bin/activate
+source .venv310/bin/activate
 pip install --upgrade pip
 ```
 
