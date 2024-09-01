@@ -129,7 +129,7 @@ Install the PyTorch.
 ```bash
 pip install torch torchvision torchaudio
 pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
-git clone https://github.com/facebookresearch/pytorch3d.git
+cd ~ && git clone https://github.com/facebookresearch/pytorch3d.git
 cd ~/pytorch3d/ && python setup.py install
 ```
 
