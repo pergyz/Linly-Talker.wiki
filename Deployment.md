@@ -136,6 +136,13 @@ source .venv/bin/activate
 pip install --upgrade pip
 ```
 
+```bash
+cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
+cd ~/Linly-Talker/ && python3.11 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+```
+
 Install the PyTorch.
 
 ```bash
