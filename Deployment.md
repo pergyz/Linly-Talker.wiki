@@ -140,21 +140,21 @@ Clone the GitHub repository and activate a virtual environment.
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
-cd ~/Linly-Talker/ && python3.12 -m venv .venv
+cd ~/Linly-Talker/ && python3.12 -m venv .venv312
 source .venv/bin/activate
 pip install --upgrade pip
 ```
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
-cd ~/Linly-Talker/ && python3.11 -m venv .venv
+cd ~/Linly-Talker/ && python3.11 -m venv .venv311
 source .venv/bin/activate
 pip install --upgrade pip
 ```
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
-cd ~/Linly-Talker/ && python3.10 -m venv .venv
+cd ~/Linly-Talker/ && python3.10 -m venv .venv310
 source .venv/bin/activate
 pip install --upgrade pip
 ```
@@ -187,8 +187,6 @@ cd ~/pytorch3d/ && python setup.py install
 ```bash
 cd ~/Linly-Talker/
 sh scripts/download_models.sh
-wget https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc/mapping_00229-model.pth.tar -O ~/Linly-Talker/checkpoints/mapping_00229-model.pth.tar
-wget https://github.com/OpenTalker/SadTalker/releases/download/v0.0.2-rc/SadTalker_V0.0.2_256.safetensors -O ~/Linly-Talker/checkpoints/SadTalker_V0.0.2_256.safetensors
 ```
 
 ![下载文件](https://pic1.zhimg.com/v2-5f1edcc7f135797f130dbe1565e4e889.png)
