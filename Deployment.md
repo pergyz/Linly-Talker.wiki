@@ -125,7 +125,7 @@ sudo make altinstall
 ```
 wget https://www.python.org/ftp/python/3.10.14/Python-3.10.14.tgz -O ~/Python-3.10.14.tgz
 cd ~ && tar -xvzf Python-3.10.14.tgz
-cd ~/Python-3.11.9/
+cd ~/Python-3.10.14/
 ./configure
 make
 sudo make altinstall
