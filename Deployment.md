@@ -106,7 +106,7 @@ Build the latest Python.
 
 ```bash
 wget https://www.python.org/ftp/python/3.12.5/Python-3.12.5.tgz -O ~/Python-3.12.5.tgz
-tar -xvzf ~/Python-3.12.5.tgz
+cd ~ && tar -xvzf ~/Python-3.12.5.tgz
 cd ~/Python-3.12.5/
 ./configure
 make
@@ -115,7 +115,16 @@ sudo make altinstall
 
 ```
 wget https://www.python.org/ftp/python/3.11.9/Python-3.11.9.tgz -O ~/Python-3.11.9.tgz
-tar -xvzf Python-3.11.9.tgz
+cd ~ && tar -xvzf Python-3.11.9.tgz
+cd ~/Python-3.11.9/
+./configure
+make
+sudo make altinstall
+```
+
+```
+wget https://www.python.org/ftp/python/3.10.14/Python-3.10.14.tgz -O ~/Python-3.10.14.tgz
+cd ~ && tar -xvzf Python-3.10.14.tgz
 cd ~/Python-3.11.9/
 ./configure
 make
