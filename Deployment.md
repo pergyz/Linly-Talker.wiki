@@ -164,6 +164,7 @@ Install the PyTorch.
 
 ```bash
 pip install -r requirements_webui.txt
+pip install -r TFG/requirements_nerf.txt
 pip install torch torchvision torchaudio
 # pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
 cd ~ && git clone https://github.com/facebookresearch/pytorch3d.git
@@ -281,8 +282,3 @@ python webui.py
 
 ![MuseTalk](https://picx.zhimg.com/v2-9b997ecb8d66250c9c228702f3f54ab3.png)
 
-
-
-**！！！注意：不用了，一定要去控制台=》容器实例，把镜像实例关机，它是按时收费的，不关机会一直扣费的。**
-
-**建议选北京区的，稍微便宜一些。可以晚上部署，网速快，便宜的GPU也充足。白天部署，北京区的GPU容易没有。**
