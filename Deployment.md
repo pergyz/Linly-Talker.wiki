@@ -90,8 +90,6 @@ wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/
 sudo dpkg -i ~/cuda-keyring_1.1-1_all.deb
 sudo apt update
 sudo apt install -y cuda-toolkit-12-2
-export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
-export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 sudo apt install -y ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaudio19-dev
 sudo reboot
 ```
@@ -139,6 +137,8 @@ Clone the GitHub repository and activate a virtual environment.
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && python3.12 -m venv .venv312
 source .venv312/bin/activate
+export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 pip install --upgrade pip
 ```
 
@@ -146,6 +146,8 @@ pip install --upgrade pip
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && python3.11 -m venv .venv311
 source .venv311/bin/activate
+export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 pip install --upgrade pip
 ```
 
@@ -153,14 +155,17 @@ pip install --upgrade pip
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && python3.10 -m venv .venv310
 source .venv310/bin/activate
+export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 pip install --upgrade pip
 ```
 
 Install the PyTorch.
 
 ```bash
+pip install -r requirements_webui.txt
 pip install torch torchvision torchaudio
-pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
+# pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
 cd ~ && git clone https://github.com/facebookresearch/pytorch3d.git
 cd ~/pytorch3d/ && python setup.py install
 ```
