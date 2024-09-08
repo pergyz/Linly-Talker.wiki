@@ -89,7 +89,7 @@ nvidia-smi
 wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb -O ~/cuda-keyring_1.1-1_all.deb
 sudo dpkg -i ~/cuda-keyring_1.1-1_all.deb
 sudo apt update
-sudo apt install -y cuda-toolkit-12-2
+sudo apt install -y cuda-toolkit
 sudo apt install -y ffmpeg libffi-dev libbz2-dev liblzma-dev libssl-dev portaudio19-dev
 sudo reboot
 ```
@@ -100,27 +100,27 @@ sudo reboot
 Build the latest Python.
 
 ```bash
-wget https://www.python.org/ftp/python/3.12.5/Python-3.12.5.tgz -O ~/Python-3.12.5.tgz
-cd ~ && tar -xvzf ~/Python-3.12.5.tgz
-cd ~/Python-3.12.5/
+wget https://www.python.org/ftp/python/3.12.6/Python-3.12.6.tgz -O ~/Python-3.12.6.tgz
+cd ~ && tar -xvzf ~/Python-3.12.6.tgz
+cd ~/Python-3.12.6/
 ./configure
 make
 sudo make altinstall
 ```
 
 ```
-wget https://www.python.org/ftp/python/3.11.9/Python-3.11.9.tgz -O ~/Python-3.11.9.tgz
-cd ~ && tar -xvzf Python-3.11.9.tgz
-cd ~/Python-3.11.9/
+wget https://www.python.org/ftp/python/3.11.9/Python-3.11.10.tgz -O ~/Python-3.11.10.tgz
+cd ~ && tar -xvzf Python-3.11.10.tgz
+cd ~/Python-3.11.10/
 ./configure
 make
 sudo make altinstall
 ```
 
 ```
-wget https://www.python.org/ftp/python/3.10.14/Python-3.10.14.tgz -O ~/Python-3.10.14.tgz
-cd ~ && tar -xvzf Python-3.10.14.tgz
-cd ~/Python-3.10.14/
+wget https://www.python.org/ftp/python/3.10.15/Python-3.10.15.tgz -O ~/Python-3.10.15.tgz
+cd ~ && tar -xvzf Python-3.10.15.tgz
+cd ~/Python-3.10.15/
 ./configure
 make
 sudo make altinstall
