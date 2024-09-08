@@ -137,8 +137,8 @@ Clone the GitHub repository and activate a virtual environment.
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && git submodule update --init --recursive && python3.12 -m venv .venv312
 source .venv312/bin/activate
-export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
-export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 pip install --upgrade pip
 ```
 
@@ -146,8 +146,8 @@ pip install --upgrade pip
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && git submodule update --init --recursive && python3.11 -m venv .venv311
 source .venv311/bin/activate
-export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
-export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 pip install --upgrade pip
 ```
 
@@ -155,8 +155,8 @@ pip install --upgrade pip
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
 cd ~/Linly-Talker/ && git submodule update --init --recursive && python3.10 -m venv .venv310
 source .venv310/bin/activate
-export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
-export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 pip install --upgrade pip
 ```
 
