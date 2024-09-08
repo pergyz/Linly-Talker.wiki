@@ -135,7 +135,7 @@ Clone the GitHub repository and activate a virtual environment.
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
-cd ~/Linly-Talker/ && python3.12 -m venv .venv312
+cd ~/Linly-Talker/ && git submodule update --init --recursive && python3.12 -m venv .venv312
 source .venv312/bin/activate
 export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
@@ -144,7 +144,7 @@ pip install --upgrade pip
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
-cd ~/Linly-Talker/ && python3.11 -m venv .venv311
+cd ~/Linly-Talker/ && git submodule update --init --recursive && python3.11 -m venv .venv311
 source .venv311/bin/activate
 export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
@@ -153,7 +153,7 @@ pip install --upgrade pip
 
 ```bash
 cd ~ && git clone https://github.com/pergyz/Linly-Talker.git
-cd ~/Linly-Talker/ && python3.10 -m venv .venv310
+cd ~/Linly-Talker/ && git submodule update --init --recursive && python3.10 -m venv .venv310
 source .venv310/bin/activate
 export PATH=/usr/local/cuda-12.2/bin${PATH:+:${PATH}}
 export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
@@ -165,7 +165,7 @@ Install the PyTorch.
 ```bash
 pip install -r requirements_webui.txt
 pip install -r TFG/requirements_nerf.txt
-pip install torch torchvision torchaudio
+# pip install torch torchvision torchaudio
 # pip install av basicsr curl_cffi edge_tts facexlib face_alignment gfpgan gradio g4f imageio joblib kornia librosa lpips ninja numba numpy openai PyAudio pydub PyMCubes PyYAML resampy safetensors scikit-image scipy tensorboardX torch_ema tqdm transformers trimesh ultralytics yacs zhconv
 cd ~ && git clone https://github.com/facebookresearch/pytorch3d.git
 cd ~/pytorch3d/ && python setup.py install
